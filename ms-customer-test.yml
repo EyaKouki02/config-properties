@@ -1,0 +1,11 @@
+build:
+  version: "4.0"
+
+customers:
+  message: "Welcome to iTeam cash bank-customers GIT-L test APIs"
+  contactDetails:
+    name: "Haykel Kalai - TEST Ingineer"
+    mail: "haykel.kalai@iteam-univ.tn"
+  onCallSupport:
+    - (216) 23 786 669
+    - (216) 50 255 166

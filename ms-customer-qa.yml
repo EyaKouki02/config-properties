@@ -1,0 +1,12 @@
+build:
+  version: "3.0"
+
+customers:
+  message: "Welcome to iTeam cash bank-customers GIT-L QA APIs"
+  contactDetails:
+    name: "Safiya Magherbi - QA Ingineer"
+    mail: "safiya.magherbii@iteam-univ.tn"
+  onCallSupport:
+    - (216) 23 234 765
+    - (216) 56 777 166
+

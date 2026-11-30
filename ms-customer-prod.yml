@@ -1,0 +1,12 @@
+build:
+  version: "2.0"
+
+customers:
+  message: "Welcome to iTeam cash bank-customers GIT-L PROD APIs"
+  contactDetails:
+    name: "Syrine El Houla - Product Owner"
+    mail: "syrine.elhoula@iteam-univ.tn"
+  onCallSupport:
+    - (216) 23 777 987
+    - (216) 56 321 653
+

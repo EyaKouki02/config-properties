@@ -1,0 +1,11 @@
+build:
+  version: 1.0.1
+
+customers:
+  message: "Welcome to iTeam cash bank-customers GIT-local dev APIs"
+  contactDetails:
+    name: "Eya Kouki - Dev Ingineer"
+    mail: "eya.kouki@iteam-univ.tn"
+  onCallSupport:
+    - (216) 123 456 789
+    - (216) 97 235 166
